@@ -1,0 +1,7 @@
+# Use the base image
+FROM svfe/svfe-api-firmador:v20230109
+EXPOSE 8113
+
+RUN mkdir /uploads
+
+COPY temp /uploads
